@@ -1,0 +1,65 @@
+digraph {
+	compound = "true"
+	newrank = "true"
+	subgraph "root" {
+		"[root] aws_iam_policy.worker (expand)" [label = "aws_iam_policy.worker", shape = "box"]
+		"[root] aws_iam_role.worker (expand)" [label = "aws_iam_role.worker", shape = "box"]
+		"[root] aws_iam_role_policy_attachment.worker (expand)" [label = "aws_iam_role_policy_attachment.worker", shape = "box"]
+		"[root] aws_internet_gateway.igw (expand)" [label = "aws_internet_gateway.igw", shape = "box"]
+		"[root] aws_route_table.public (expand)" [label = "aws_route_table.public", shape = "box"]
+		"[root] aws_route_table_association.public (expand)" [label = "aws_route_table_association.public", shape = "box"]
+		"[root] aws_s3_bucket.inxesta (expand)" [label = "aws_s3_bucket.inxesta", shape = "box"]
+		"[root] aws_s3_bucket_lifecycle_configuration.inxesta (expand)" [label = "aws_s3_bucket_lifecycle_configuration.inxesta", shape = "box"]
+		"[root] aws_s3_bucket_versioning.inxesta (expand)" [label = "aws_s3_bucket_versioning.inxesta", shape = "box"]
+		"[root] aws_security_group.perimeter_sg (expand)" [label = "aws_security_group.perimeter_sg", shape = "box"]
+		"[root] aws_sqs_queue.dql (expand)" [label = "aws_sqs_queue.dql", shape = "box"]
+		"[root] aws_sqs_queue.main (expand)" [label = "aws_sqs_queue.main", shape = "box"]
+		"[root] aws_subnet.subnets (expand)" [label = "aws_subnet.subnets", shape = "box"]
+		"[root] aws_vpc.main (expand)" [label = "aws_vpc.main", shape = "box"]
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"]" [label = "provider[\"registry.opentofu.org/hashicorp/aws\"]", shape = "diamond"]
+		"[root] var.aws_region" [label = "var.aws_region", shape = "note"]
+		"[root] var.emulator_endpoint" [label = "var.emulator_endpoint", shape = "note"]
+		"[root] var.ingress_rules" [label = "var.ingress_rules", shape = "note"]
+		"[root] var.project_name" [label = "var.project_name", shape = "note"]
+		"[root] var.subnets" [label = "var.subnets", shape = "note"]
+		"[root] var.vpc_cidr" [label = "var.vpc_cidr", shape = "note"]
+		"[root] aws_iam_policy.worker (expand)" -> "[root] aws_s3_bucket.inxesta (expand)"
+		"[root] aws_iam_policy.worker (expand)" -> "[root] aws_sqs_queue.main (expand)"
+		"[root] aws_iam_role.worker (expand)" -> "[root] provider[\"registry.opentofu.org/hashicorp/aws\"]"
+		"[root] aws_iam_role.worker (expand)" -> "[root] var.project_name (expand, reference)"
+		"[root] aws_iam_role_policy_attachment.worker (expand)" -> "[root] aws_iam_policy.worker (expand)"
+		"[root] aws_iam_role_policy_attachment.worker (expand)" -> "[root] aws_iam_role.worker (expand)"
+		"[root] aws_internet_gateway.igw (expand)" -> "[root] aws_vpc.main (expand)"
+		"[root] aws_route_table.public (expand)" -> "[root] aws_internet_gateway.igw (expand)"
+		"[root] aws_route_table_association.public (expand)" -> "[root] aws_route_table.public (expand)"
+		"[root] aws_route_table_association.public (expand)" -> "[root] aws_subnet.subnets (expand)"
+		"[root] aws_s3_bucket.inxesta (expand)" -> "[root] provider[\"registry.opentofu.org/hashicorp/aws\"]"
+		"[root] aws_s3_bucket.inxesta (expand)" -> "[root] var.project_name (expand, reference)"
+		"[root] aws_s3_bucket_lifecycle_configuration.inxesta (expand)" -> "[root] aws_s3_bucket_versioning.inxesta (expand)"
+		"[root] aws_s3_bucket_versioning.inxesta (expand)" -> "[root] aws_s3_bucket.inxesta (expand)"
+		"[root] aws_security_group.perimeter_sg (expand)" -> "[root] aws_vpc.main (expand)"
+		"[root] aws_security_group.perimeter_sg (expand)" -> "[root] var.ingress_rules (expand, reference)"
+		"[root] aws_sqs_queue.dql (expand)" -> "[root] provider[\"registry.opentofu.org/hashicorp/aws\"]"
+		"[root] aws_sqs_queue.dql (expand)" -> "[root] var.project_name (expand, reference)"
+		"[root] aws_sqs_queue.main (expand)" -> "[root] aws_sqs_queue.dql (expand)"
+		"[root] aws_subnet.subnets (expand)" -> "[root] aws_vpc.main (expand)"
+		"[root] aws_subnet.subnets (expand)" -> "[root] var.subnets (expand, reference)"
+		"[root] aws_vpc.main (expand)" -> "[root] provider[\"registry.opentofu.org/hashicorp/aws\"]"
+		"[root] aws_vpc.main (expand)" -> "[root] var.project_name (expand, reference)"
+		"[root] aws_vpc.main (expand)" -> "[root] var.vpc_cidr (expand, reference)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"] (close)" -> "[root] aws_iam_role_policy_attachment.worker (expand)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"] (close)" -> "[root] aws_route_table_association.public (expand)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"] (close)" -> "[root] aws_s3_bucket_lifecycle_configuration.inxesta (expand)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"] (close)" -> "[root] aws_security_group.perimeter_sg (expand)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"]" -> "[root] var.aws_region (expand, reference)"
+		"[root] provider[\"registry.opentofu.org/hashicorp/aws\"]" -> "[root] var.emulator_endpoint (expand, reference)"
+		"[root] root" -> "[root] provider[\"registry.opentofu.org/hashicorp/aws\"] (close)"
+		"[root] var.aws_region (expand, reference)" -> "[root] var.aws_region"
+		"[root] var.emulator_endpoint (expand, reference)" -> "[root] var.emulator_endpoint"
+		"[root] var.ingress_rules (expand, reference)" -> "[root] var.ingress_rules"
+		"[root] var.project_name (expand, reference)" -> "[root] var.project_name"
+		"[root] var.subnets (expand, reference)" -> "[root] var.subnets"
+		"[root] var.vpc_cidr (expand, reference)" -> "[root] var.vpc_cidr"
+	}
+}
+

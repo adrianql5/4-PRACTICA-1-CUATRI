@@ -1,0 +1,40 @@
+services:
+  redis-servidor:
+    build: ./redis 
+    command: ["redis-server", "--protected-mode", "no", "--requirepass", "${REDIS_PASSWORD}"]
+    networks:
+      - backend
+    volumes:
+      - redis-data:/data
+    environment:
+      - REDISCLI_AUTH=${REDIS_PASSWORD}
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s 
+      timeout: 3s 
+      retries: 5 
+      start_period: 5s
+
+  webapp:
+    build: ./webapp 
+    command: ["flask", "run"]
+    ports:
+      - "80:5000"
+    volumes:
+      - ./webapp/src:/src 
+    depends_on:
+      redis-servidor:
+        condition: service_healthy  
+    networks:
+      - frontend
+      - backend
+    environment:
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+
+networks: 
+  frontend:
+  backend:
+    internal: true 
+
+volumes:
+  redis-data:

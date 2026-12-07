@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workload>
+  <strSizerName>HPE Power Advisor</strSizerName>
+  <strSizerVersion>16.10.2</strSizerVersion>
+  <InputVoltage>230</InputVoltage>
+  <VoltageType>VAC</VoltageType>
+  <Country>ESP</Country>
+  <localUtilityRate>0.15</localUtilityRate>
+  <custdef>NA</custdef>
+  <startDate>09/22/2026</startDate>
+  <Duration>3</Duration>
+  <pue>1.55</pue>
+  <eulot9>Agreed</eulot9>
+  <Interview>
+    <Server Path="/LeftNav_MLServer_Images/HPE-ProLiant-Compute-ML350-Gen12-NC-Configure-to-order-Server.gif" partnumber="P72297-B21" ID="QzHzPXc" TurboMode="False" FanRedundant="True" Selected="True" Type="Servers" Name="HPE ProLiant Compute ML350 Gen12 NC Configure-to-order Server" Height="5" Weight="45.13" refName="HPE ProLiant ML350 Gen12" LName="HPE ProLiant Compute ML350 Gen12 NC Configure-to-order Server">
+      <ModelDetails>
+        <Processor>
+          <Item>
+            <partnumber>P73834-B21</partnumber>
+            <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+            <processortype>Sixty Four Core</processortype>
+            <processorseries>Sixty Four Core</processorseries>
+            <quantity>2</quantity>
+          </Item>
+        </Processor>
+        <Memory>
+          <Item>
+            <partnumber>P69728-B21</partnumber>
+            <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+            <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+            <memorytype>DDR-5</memorytype>
+            <quantity>4</quantity>
+            <dimmtype>DDR5</dimmtype>
+          </Item>
+        </Memory>
+        <DriveCage>
+          <Item>
+            <partnumber>P72318-B21</partnumber>
+            <DriveCagename>HPE ProLiant Compute ML350 Gen12 8SFF x1 Tri-Mode Drive Cage Kit(P72318-B21)</DriveCagename>
+            <DriveCagetype>Front</DriveCagetype>
+            <quantity>1</quantity>
+            <maxsffbase>8</maxsffbase>
+            <maxlffbase>0</maxlffbase>
+            <maxsffNvMebase>8</maxsffNvMebase>
+            <maxsffNVMeEmbedded>8</maxsffNVMeEmbedded>
+            <maxedsffNvMebase>0</maxedsffNvMebase>
+          </Item>
+        </DriveCage>
+        <HardDrive>
+          <Item>
+            <partnumber>P63849-B21</partnumber>
+            <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+            <harddrivetype>SSD</harddrivetype>
+            <quantity>3</quantity>
+            <HDType>SFF NVMe</HDType>
+            <box>
+            </box>
+          </Item>
+        </HardDrive>
+        <Expansion>
+          <Item>
+            <partnumber>P10097-B21</partnumber>
+            <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+            <cardtype>OCP</cardtype>
+            <expansiontype>OCP3</expansiontype>
+            <quantity>1</quantity>
+            <powersource>
+            </powersource>
+          </Item>
+          <Item>
+            <partnumber>R2E09A</partnumber>
+            <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+            <cardtype>PCIe</cardtype>
+            <expansiontype>Storage Controller - HBA</expansiontype>
+            <quantity>1</quantity>
+            <powersource>
+            </powersource>
+          </Item>
+        </Expansion>
+        <PowerSupply>
+          <Item>
+            <partnumber>P44712-B21</partnumber>
+            <PowerSupplyname>HPE 1800W-2200W Flex Slot Titanium Hot Plug Power Supply Kit(P44712-B21)</PowerSupplyname>
+            <PowerSupplytype>PowerSupply</PowerSupplytype>
+            <quantity>2</quantity>
+          </Item>
+        </PowerSupply>
+        <PowerRedundancy>None</PowerRedundancy>
+        <SliderUtilization>50</SliderUtilization>
+        <TurboModeCheck>false</TurboModeCheck>
+        <GPUMode />
+        <CoolingOptions />
+      </ModelDetails>
+      <PowerSummary>
+        <VARating>816.74</VARating>
+        <TotalBTUHR>2772.53</TotalBTUHR>
+        <TotalSystemInput>3.55</TotalSystemInput>
+        <TotalWattage>813.06</TotalWattage>
+        <Idle>266.72</Idle>
+        <CircuitSizing>1367.51</CircuitSizing>
+        <PSSelected>2</PSSelected>
+        <Turbo>1511.75</Turbo>
+        <FanBlowOut>0</FanBlowOut>
+        <TotalDcPower>1311.96</TotalDcPower>
+        <TotalDcTurbo>1450.36</TotalDcTurbo>
+        <IdlePEM>239.57</IdlePEM>
+        <TotalWattagePD2>0</TotalWattagePD2>
+        <IdlePD2>0</IdlePD2>
+        <CircuitSizingPD2>0</CircuitSizingPD2>
+        <TotalWattagePD3>0</TotalWattagePD3>
+        <IdlePD3>0</IdlePD3>
+        <CircuitSizingPD3>0</CircuitSizingPD3>
+        <TotalWattagePD1>0</TotalWattagePD1>
+        <IdlePD1>0</IdlePD1>
+        <CircuitSizingPD1>0</CircuitSizingPD1>
+        <PD1_2PartNumbers />
+        <PD2PartNumbers />
+        <PD2_3PartNumbers />
+        <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+        <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+        <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+        <PD1_TotalPowerConsumption>775.7649</PD1_TotalPowerConsumption>
+        <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+        <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+      </PowerSummary>
+    </Server>
+  </Interview>
+</workload>

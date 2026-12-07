@@ -1,0 +1,12 @@
+# Floci: emulador local de AWS (S3, Lambda, IAM...) en http://localhost:4566
+services:
+  floci:
+    image: floci/floci:latest
+    ports:
+      - "4566:4566"
+    environment:
+      # Nome do servizo: as Lambdas usano este host para falar con Floci
+      FLOCI_HOSTNAME: floci
+    volumes:
+      # Necesario: Floci lanza cada Lambda nun contedor Docker
+      - /var/run/docker.sock:/var/run/docker.sock

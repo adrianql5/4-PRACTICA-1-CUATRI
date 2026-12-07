@@ -1,0 +1,2418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workload>
+  <strSizerName>HPE Power Advisor</strSizerName>
+  <strSizerVersion>16.10.2</strSizerVersion>
+  <InputVoltage>230</InputVoltage>
+  <VoltageType>VAC</VoltageType>
+  <Country>ESP</Country>
+  <localUtilityRate>0.15</localUtilityRate>
+  <custdef>NA</custdef>
+  <startDate>09/22/2026</startDate>
+  <Duration>3</Duration>
+  <pue>1.55</pue>
+  <Interview>
+    <Rack Path="/LeftNav_Rack_Images/42-U.gif" Name="42" LName="42U Rack" Height="42" Selected="True" ID="LZytR49" partnumber="P9K09A" description="HPE 42U 600mm x 1200mm G2 Kitted Advanced Pallet Rack with Side Panels and Baying" Weight="141" Length="600" Width="1200">
+      <Server partnumber="P51174-B21" Path="/LeftNav_Enclousers_Images/T-Bird.gif" ID="0kMwpn0" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE Synergy 12000 CTO Frame(1)" Name="HPE Synergy 12000 CTO Frame" Height="10" Weight="110.36" Position="11" Type="Synergy Frame" AllBaySame="False">
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="2REoRry" Size="half" Width="SINGLE" Weight="8.16" BayPosition="1" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <ModelDetails>
+          <PowerSupply>
+            <Item>
+              <partnumber>P44712-B21</partnumber>
+              <PowerSupplyname>HPE 1800W-2200W Flex Slot Titanium Hot Plug Power Supply Kit(P44712-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>12</quantity>
+            </Item>
+          </PowerSupply>
+          <PSAdapter>
+            <Item>
+              <partnumber>P44074-B21</partnumber>
+              <PSAdaptername>HPE Synergy Dual Flex Slot Power Supply Adapter(P44074-B21)</PSAdaptername>
+              <quantity>6</quantity>
+            </Item>
+          </PSAdapter>
+        </ModelDetails>
+        <Utilization>50</Utilization>
+        <GeneralConfiguration>
+          <SliderUtilization>50</SliderUtilization>
+          <AmbientEnvironmentSetting>ASHRAE A2</AmbientEnvironmentSetting>
+          <ThermalConfiguration>Optimal Cooling</ThermalConfiguration>
+          <FanType>New</FanType>
+          <CoolingFan>10</CoolingFan>
+          <HTCCPUCount>0</HTCCPUCount>
+          <PowerPhase>Single</PowerPhase>
+          <PowerRedundancy>N+N – Redundant Power feed</PowerRedundancy>
+          <FrameLinkModule partnumber="804942-B21" description="HPE Synergy Frame Link Module(804942-B21)">Redundant</FrameLinkModule>
+          <ApplianceBay1 partnumber="">Empty</ApplianceBay1>
+          <ApplianceBay2 partnumber="">Empty</ApplianceBay2>
+        </GeneralConfiguration>
+        <Interconnects>
+          <Interconnect partnumber="K2Q83A" Slot="Slot 1" type="Fibre" SupportedModule="">Brocade 16Gb/12 Fibre Channel SAN Switch Module for HPE Synergy(K2Q83A)</Interconnect>
+        </Interconnects>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="kQRuSQy" Size="half" Width="SINGLE" Weight="8.16" BayPosition="2" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="TWGDP0k" Size="half" Width="SINGLE" Weight="8.16" BayPosition="3" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="vpS1FSe" Size="half" Width="SINGLE" Weight="8.16" BayPosition="4" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="XYSO1MH" Size="half" Width="SINGLE" Weight="8.16" BayPosition="5" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="x97vwUT" Size="half" Width="SINGLE" Weight="8.16" BayPosition="6" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="Ld4TEu5" Size="half" Width="SINGLE" Weight="8.16" BayPosition="7" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="XswKbWW" Size="half" Width="SINGLE" Weight="8.16" BayPosition="8" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="Rg6djKV" Size="half" Width="SINGLE" Weight="8.16" BayPosition="9" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="Te0ckL6" Size="half" Width="SINGLE" Weight="8.16" BayPosition="10" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="QHBULfs" Size="half" Width="SINGLE" Weight="8.16" BayPosition="11" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="JwUtdMl" Size="half" Width="SINGLE" Weight="8.16" BayPosition="12" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <Solution Name="c-Class" Config="true">
+          <TotalIdleInputPower>2489.87</TotalIdleInputPower>
+          <TotalMaxInputPower>13002.11</TotalMaxInputPower>
+          <TotalUtilizationInputPower>7745.99</TotalUtilizationInputPower>
+          <TotalIdleInputVA>2515.02</TotalIdleInputVA>
+          <TotalMaxInputVA>13133.44</TotalMaxInputVA>
+          <TotalUtilizationInputVA>7824.23</TotalUtilizationInputVA>
+          <TotalIdleInputCurrent>10.93</TotalIdleInputCurrent>
+          <TotalMaxInputCurrent>57.1</TotalMaxInputCurrent>
+          <TotalUtilizationInputCurrent>34.02</TotalUtilizationInputCurrent>
+          <TotalIdleInputBTU>8490.47</TotalIdleInputBTU>
+          <TotalMaxInputBTU>44337.18</TotalMaxInputBTU>
+          <TotalUtilizationInputBTU>26413.82</TotalUtilizationInputBTU>
+          <TotalDcPower>12352</TotalDcPower>
+          <MinPSUforConfiguration>12</MinPSUforConfiguration>
+          <PowerSupplyRequired>0,235.2,2100</PowerSupplyRequired>
+          <AllocationPower>11380</AllocationPower>
+        </Solution>
+      </Server>
+      <Server partnumber="P51174-B21" Path="/LeftNav_Enclousers_Images/T-Bird.gif" ID="JIZ4C2M" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE Synergy 12000 CTO Frame(1)(1)" Name="HPE Synergy 12000 CTO Frame" Height="10" Weight="110.36" Position="1" Type="Synergy Frame" AllBaySame="False">
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="sWQSyoK" Size="half" Width="SINGLE" Weight="8.16" BayPosition="1" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <ModelDetails>
+          <PowerSupply>
+            <Item>
+              <partnumber>P44712-B21</partnumber>
+              <PowerSupplyname>HPE 1800W-2200W Flex Slot Titanium Hot Plug Power Supply Kit(P44712-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>12</quantity>
+            </Item>
+          </PowerSupply>
+          <PSAdapter>
+            <Item>
+              <partnumber>P44074-B21</partnumber>
+              <PSAdaptername>HPE Synergy Dual Flex Slot Power Supply Adapter(P44074-B21)</PSAdaptername>
+              <quantity>6</quantity>
+            </Item>
+          </PSAdapter>
+        </ModelDetails>
+        <Utilization>50</Utilization>
+        <GeneralConfiguration>
+          <SliderUtilization>50</SliderUtilization>
+          <AmbientEnvironmentSetting>ASHRAE A2</AmbientEnvironmentSetting>
+          <ThermalConfiguration>Optimal Cooling</ThermalConfiguration>
+          <FanType>New</FanType>
+          <CoolingFan>10</CoolingFan>
+          <HTCCPUCount>0</HTCCPUCount>
+          <PowerPhase>Single</PowerPhase>
+          <PowerRedundancy>N+N – Redundant Power feed</PowerRedundancy>
+          <FrameLinkModule partnumber="804942-B21" description="HPE Synergy Frame Link Module(804942-B21)">Redundant</FrameLinkModule>
+          <ApplianceBay1 partnumber="">Empty</ApplianceBay1>
+          <ApplianceBay2 partnumber="">Empty</ApplianceBay2>
+        </GeneralConfiguration>
+        <Interconnects>
+          <Interconnect partnumber="K2Q83A" Slot="Slot 1" type="Fibre" SupportedModule="">Brocade 16Gb/12 Fibre Channel SAN Switch Module for HPE Synergy(K2Q83A)</Interconnect>
+        </Interconnects>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="6beYCo3" Size="half" Width="SINGLE" Weight="8.16" BayPosition="2" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="kBiP441" Size="half" Width="SINGLE" Weight="8.16" BayPosition="3" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="zA35Loq" Size="half" Width="SINGLE" Weight="8.16" BayPosition="4" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="6K6O7L5" Size="half" Width="SINGLE" Weight="8.16" BayPosition="5" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="YA4yRxf" Size="half" Width="SINGLE" Weight="8.16" BayPosition="6" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="bnKHidq" Size="half" Width="SINGLE" Weight="8.16" BayPosition="7" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="nfLYcjs" Size="half" Width="SINGLE" Weight="8.16" BayPosition="8" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="MEPwT3x" Size="half" Width="SINGLE" Weight="8.16" BayPosition="9" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="RKBmzhP" Size="half" Width="SINGLE" Weight="8.16" BayPosition="10" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="6rmqcXr" Size="half" Width="SINGLE" Weight="8.16" BayPosition="11" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <BLServer Path="/LeftNav_TBirdModules_Images/Synergy480-Gen12.gif" partnumber="P68217-B21" Name="HPE Synergy 480 Gen12" ID="71gbi7T" Size="half" Width="SINGLE" Weight="8.16" BayPosition="12" TurboMode="False" Selected="False" LName="HPE Synergy 480 Gen12(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)(1)" description="HPE Synergy 480 Gen12 Configure-to-order Compute Module(P68217-B21)" DriveCage="HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)">
+          <ConfiguredNode>
+            <AllNodesSame>False</AllNodesSame>
+            <IndividualNodes NodeSelected="1">True</IndividualNodes>
+          </ConfiguredNode>
+          <Node Number="1">
+            <ModelDetails>
+              <Processor>
+                <Item>
+                  <partnumber>P73834-B21</partnumber>
+                  <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+                  <processortype>Sixty Four Core</processortype>
+                  <processorseries>Sixty Four Core</processorseries>
+                  <quantity>2</quantity>
+                </Item>
+              </Processor>
+              <Memory>
+                <Item>
+                  <partnumber>P69728-B21</partnumber>
+                  <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+                  <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-52-52-52 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+                  <memorytype>DDR-5</memorytype>
+                  <quantity>4</quantity>
+                  <dimmtype>R-DIMM</dimmtype>
+                </Item>
+              </Memory>
+              <M2Adapterkit />
+              <M2 />
+              <StorageController />
+              <DriveCage>
+                <Item>
+                  <partnumber>P68218-B21</partnumber>
+                  <DriveCagename>HPE Synergy 480 Gen12 4SFF SAS/SATA/NVMe OCP Drive Cage Kit(P68218-B21)</DriveCagename>
+                  <DriveCagetype>DriveCage</DriveCagetype>
+                  <quantity>1</quantity>
+                  <maxsffbase>4</maxsffbase>
+                  <maxlffbase>0</maxlffbase>
+                  <maxsffNvMebase>4</maxsffNvMebase>
+                  <maxsffNVMeEmbedded>4</maxsffNVMeEmbedded>
+                  <maxedsffNvMebase>0</maxedsffNvMebase>
+                </Item>
+              </DriveCage>
+              <HardDrive>
+                <Item>
+                  <partnumber>P63849-B21</partnumber>
+                  <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+                  <harddrivetype>SSD</harddrivetype>
+                  <quantity>1</quantity>
+                  <HDType>SFF NVMe</HDType>
+                  <box>
+                  </box>
+                </Item>
+              </HardDrive>
+              <ExpansionModuleKit />
+              <Expansion />
+              <FlexibleLOM />
+              <IOModule />
+              <Mezzanine1>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine1>
+              <Mezzanine2>
+                <Item>
+                  <partnumber>P76653-B21</partnumber>
+                  <MezzanineName>HPE Synergy 5331C 32Gb Fibre Channel Host Bus Adapter(P76653-B21)</MezzanineName>
+                  <Mezzaninetype>Fibre Channel</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine2>
+              <Mezzanine3>
+                <Item>
+                  <partnumber>P64724-B21</partnumber>
+                  <MezzanineName>HPE Synergy 6310C 25/50Gb Ethernet Adapter(P64724-B21)</MezzanineName>
+                  <Mezzaninetype>Ethernet</Mezzaninetype>
+                  <quantity>1</quantity>
+                </Item>
+              </Mezzanine3>
+              <Mezzanine4 />
+              <Mezzanine5 />
+              <Mezzanine6 />
+              <Mezzanine7 />
+              <Mezzanine8 />
+              <Mezzanine9 />
+              <Mezzanine10 />
+              <Mezzanine11 />
+              <Mezzanine12 />
+            </ModelDetails>
+          </Node>
+        </BLServer>
+        <Solution Name="c-Class" Config="true">
+          <TotalIdleInputPower>2489.87</TotalIdleInputPower>
+          <TotalMaxInputPower>13002.11</TotalMaxInputPower>
+          <TotalUtilizationInputPower>7745.99</TotalUtilizationInputPower>
+          <TotalIdleInputVA>2515.02</TotalIdleInputVA>
+          <TotalMaxInputVA>13133.44</TotalMaxInputVA>
+          <TotalUtilizationInputVA>7824.23</TotalUtilizationInputVA>
+          <TotalIdleInputCurrent>10.93</TotalIdleInputCurrent>
+          <TotalMaxInputCurrent>57.1</TotalMaxInputCurrent>
+          <TotalUtilizationInputCurrent>34.02</TotalUtilizationInputCurrent>
+          <TotalIdleInputBTU>8490.47</TotalIdleInputBTU>
+          <TotalMaxInputBTU>44337.18</TotalMaxInputBTU>
+          <TotalUtilizationInputBTU>26413.82</TotalUtilizationInputBTU>
+          <TotalDcPower>12352</TotalDcPower>
+          <MinPSUforConfiguration>12</MinPSUforConfiguration>
+          <PowerSupplyRequired>0,235.2,2100</PowerSupplyRequired>
+          <AllocationPower>11380</AllocationPower>
+        </Solution>
+      </Server>
+      <Server partnumber="Q1J10A" Path="/LeftNav_Server_Images/D3710.gif" ID="E3xR4IH" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE D3710" Name="HPE D3710" Height="2" Weight="24.9" Position="21" Type="Storage">
+        <ModelDetails>
+          <PowerRedundancy />
+          <Processor />
+          <Memory />
+          <HardDrive>
+            <Item>
+              <partnumber>P04537-K21</partnumber>
+              <harddrivename>HPE 3.2TB SAS MU SFF SC DS SSD(P04537-K21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>24</quantity>
+              <HDType>SFF SAS</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion />
+          <PowerSupply />
+          <SliderUtilization />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>300.66</VARating>
+          <TotalBTUHR>1014.99</TotalBTUHR>
+          <TotalSystemInput>1.31</TotalSystemInput>
+          <TotalWattage>297.65</TotalWattage>
+          <Idle>223.04</Idle>
+          <CircuitSizing>358.63</CircuitSizing>
+          <TotalDcPower>329.94</TotalDcPower>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="Q1J10A" Path="/LeftNav_Server_Images/D3710.gif" ID="Vu2pDKK" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE D3710(1)" Name="HPE D3710" Height="2" Weight="24.9" Position="23" Type="Storage">
+        <ModelDetails>
+          <PowerRedundancy />
+          <Processor />
+          <Memory />
+          <HardDrive>
+            <Item>
+              <partnumber>P04537-K21</partnumber>
+              <harddrivename>HPE 3.2TB SAS MU SFF SC DS SSD(P04537-K21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>24</quantity>
+              <HDType>SFF SAS</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion />
+          <PowerSupply />
+          <SliderUtilization />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>300.66</VARating>
+          <TotalBTUHR>1014.99</TotalBTUHR>
+          <TotalSystemInput>1.31</TotalSystemInput>
+          <TotalWattage>297.65</TotalWattage>
+          <Idle>223.04</Idle>
+          <CircuitSizing>358.63</CircuitSizing>
+          <TotalDcPower>329.94</TotalDcPower>
+        </PowerSummary>
+      </Server>
+    </Rack>
+  </Interview>
+  <eulot9>Agreed</eulot9>
+</workload>

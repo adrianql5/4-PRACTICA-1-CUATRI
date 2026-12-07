@@ -1,0 +1,2707 @@
+<?xml version="1.0" encoding="utf-8"?>
+<workload>
+  <strSizerName>HPE Power Advisor</strSizerName>
+  <strSizerVersion>16.10.2</strSizerVersion>
+  <InputVoltage>208</InputVoltage>
+  <VoltageType>VAC</VoltageType>
+  <Country>ESP</Country>
+  <localUtilityRate>0.20</localUtilityRate>
+  <custdef>NA</custdef>
+  <startDate>09/22/2026</startDate>
+  <Duration>3</Duration>
+  <pue>1.55</pue>
+  <Interview>
+    <Rack Path="/LeftNav_Rack_Images/42-U.gif" Name="42" LName="42U Rack" Height="42" Selected="False" ID="VOY1wvy" partnumber="P9K09A" description="HPE 42U 600mm x 1200mm G2 Kitted Advanced Pallet Rack with Side Panels and Baying" Weight="141" Length="600" Width="1200">
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="Ix0ukvx" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="1" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="PhHs0xq" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="3" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="VAXH0ZS" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(1)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="5" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="W4DdIGj" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(2)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="7" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="X05UdeL" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(3)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="9" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="GmDJ78M" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(4)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="11" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="3c7cc4J" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(5)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="13" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="wAck6iN" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(6)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="15" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="ijGUNzx" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(7)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="17" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="4g8FWFJ" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(8)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="19" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="u0vC0aF" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(9)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="21" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="g9y0rk0" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(10)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="23" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+    </Rack>
+    <Rack Path="/LeftNav_Rack_Images/42-U.gif" Name="42" LName="42U Rack(1)" Height="42" Selected="True" ID="tZdMXgB" partnumber="P9K09A" description="HPE 42U 600mm x 1200mm G2 Kitted Advanced Pallet Rack with Side Panels and Baying" Weight="141" Length="600" Width="1200">
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="dDRxFVK" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="1" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="QcT7VFI" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="3" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="BPXESU5" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(1)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="5" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="P4j9wTq" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(2)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="7" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="A2ASp91" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(3)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="9" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="M8VcMgS" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(4)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="11" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="GeiNRbR" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(5)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="13" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="xVB3Age" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(6)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="15" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="ZPZhgcx" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(7)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="17" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="RxHRDty" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(8)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="19" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="dK9F6ie" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(9)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="21" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+      <Server partnumber="P73282-B21" Path="/LeftNav_Server_Images/DL380-Gen12-8SFF.gif" ID="ViJWDLe" TurboMode="False" FanRedundant="False" Selected="False" LName="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server(1)(10)" Name="HPE ProLiant Compute DL380 Gen12 SFF NC Configure-to-order Server" Height="2" Weight="33" Position="23" Type="Servers" IncludeFanMax="False">
+        <ModelDetails>
+          <Processor>
+            <Item>
+              <partnumber>P73834-B21</partnumber>
+              <processorname>Intel Xeon 6767P 2.4GHz 64-core 350W Processor for HPE(P73834-B21)</processorname>
+              <processortype>Sixty Four Core</processortype>
+              <processorseries>Sixty Four Core</processorseries>
+              <quantity>2</quantity>
+            </Item>
+          </Processor>
+          <Memory>
+            <Item>
+              <partnumber>P69728-B21</partnumber>
+              <memoryname>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</memoryname>
+              <ranks>HPE 64GB (1x64GB) Dual Rank x4 DDR5-6400 CAS-46-45-45 EC8 Registered Smart Memory Kit(P69728-B21)</ranks>
+              <memorytype>DDR-5</memorytype>
+              <quantity>4</quantity>
+              <dimmtype>R-DIMM</dimmtype>
+            </Item>
+          </Memory>
+          <DriveCage>
+            <Item>
+              <partnumber>P75741-B21</partnumber>
+              <DriveCagename>HPE ProLiant Compute DL3XX Gen12 8SFF x4 U.3 Tri-Mode Drive Cage Kit(P75741-B21)</DriveCagename>
+              <DriveCagetype>U.3 8SFF x4 Front</DriveCagetype>
+              <quantity>1</quantity>
+              <maxsffbase>8</maxsffbase>
+              <maxlffbase>0</maxlffbase>
+              <maxsffNvMebase>8</maxsffNvMebase>
+              <maxsffNVMeEmbedded />
+              <maxedsffNvMebase>0</maxedsffNvMebase>
+            </Item>
+          </DriveCage>
+          <HardDrive>
+            <Item>
+              <partnumber>P63849-B21</partnumber>
+              <harddrivename>HPE 3.2TB NVMe Gen4 High Performance Mixed Use SFF BC U.3 CM7 SSD(P63849-B21)</harddrivename>
+              <harddrivetype>SSD</harddrivetype>
+              <quantity>3</quantity>
+              <HDType>SFF NVMe</HDType>
+              <box>
+              </box>
+            </Item>
+          </HardDrive>
+          <Expansion>
+            <Item>
+              <partnumber>P10097-B21</partnumber>
+              <expansionname>Broadcom BCM57416 Ethernet 10Gb 2-port BASE-T OCP3 Adapter for HPE(P10097-B21)</expansionname>
+              <cardtype>OCP</cardtype>
+              <expansiontype>OCP3</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+            <Item>
+              <partnumber>R2E09A</partnumber>
+              <expansionname>HPE SN1610Q 32Gb 2-port Fibre Channel Host Bus Adapter(R2E09A)</expansionname>
+              <cardtype>PCIe</cardtype>
+              <expansiontype>Storage Controller - HBA</expansiontype>
+              <quantity>1</quantity>
+              <powersource>
+              </powersource>
+            </Item>
+          </Expansion>
+          <PowerSupply>
+            <Item>
+              <partnumber>P03178-B21</partnumber>
+              <PowerSupplyname>HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit(P03178-B21)</PowerSupplyname>
+              <PowerSupplytype>PowerSupply</PowerSupplytype>
+              <quantity>1</quantity>
+            </Item>
+          </PowerSupply>
+          <PowerRedundancy>None</PowerRedundancy>
+          <SliderUtilization>50</SliderUtilization>
+          <TurboModeCheck>false</TurboModeCheck>
+          <GPUMode />
+          <CoolingOptions />
+        </ModelDetails>
+        <PowerSummary>
+          <VARating>612.12</VARating>
+          <TotalBTUHR>2086.28</TotalBTUHR>
+          <TotalSystemInput>2.94</TotalSystemInput>
+          <TotalWattage>611.81</TotalWattage>
+          <Idle>243.37</Idle>
+          <CircuitSizing>998.45</CircuitSizing>
+          <PSSelected>1</PSSelected>
+          <Turbo>1168.68</Turbo>
+          <FanBlowOut>0</FanBlowOut>
+          <TotalDcPower>943.32</TotalDcPower>
+          <TotalDcTurbo>1081.72</TotalDcTurbo>
+          <IdlePEM>230.93</IdlePEM>
+          <TotalWattagePD2>0</TotalWattagePD2>
+          <IdlePD2>0</IdlePD2>
+          <CircuitSizingPD2>0</CircuitSizingPD2>
+          <TotalWattagePD3>0</TotalWattagePD3>
+          <IdlePD3>0</IdlePD3>
+          <CircuitSizingPD3>0</CircuitSizingPD3>
+          <TotalWattagePD1>0</TotalWattagePD1>
+          <IdlePD1>0</IdlePD1>
+          <CircuitSizingPD1>0</CircuitSizingPD1>
+          <PD1_2PartNumbers />
+          <PD2PartNumbers />
+          <PD2_3PartNumbers />
+          <PD1_PowerSupplyCount>0</PD1_PowerSupplyCount>
+          <PD2_PowerSupplyCount>0</PD2_PowerSupplyCount>
+          <PD3_PowerSupplyCount>0</PD3_PowerSupplyCount>
+          <PD1_TotalPowerConsumption>587.1249</PD1_TotalPowerConsumption>
+          <PD2_TotalPowerConsumption>0</PD2_TotalPowerConsumption>
+          <PD3_TotalPowerConsumption>0</PD3_TotalPowerConsumption>
+        </PowerSummary>
+      </Server>
+    </Rack>
+  </Interview>
+</workload>

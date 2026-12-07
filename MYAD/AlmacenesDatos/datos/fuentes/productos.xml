@@ -1,0 +1,1019 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogo origen="productos.csv (annex1.csv)">
+  <categoria codigo="1011010101" nombre="Flower/Leaf Vegetables">
+    <producto>
+      <codigo>102900005115168</codigo>
+      <nombre>Niushou Shengcai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115199</codigo>
+      <nombre>Sichuan Red Cedar</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115625</codigo>
+      <nombre>Local Xiaomao Cabbage</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115748</codigo>
+      <nombre>White Caitai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115762</codigo>
+      <nombre>Amaranth</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115779</codigo>
+      <nombre>Yunnan Shengcai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115786</codigo>
+      <nombre>Zhuyecai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115793</codigo>
+      <nombre>Chinese Cabbage</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115816</codigo>
+      <nombre>Nanguajian</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115823</codigo>
+      <nombre>Shanghaiqing</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115854</codigo>
+      <nombre>Radish Leaves</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115861</codigo>
+      <nombre>Niushou Youcai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115878</codigo>
+      <nombre>Garden Chrysanthemum</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115885</codigo>
+      <nombre>Caidian Quinoa Artemisia</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115908</codigo>
+      <nombre>Caixin</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115946</codigo>
+      <nombre>Muercai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115960</codigo>
+      <nombre>Chinese Cabbage</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115977</codigo>
+      <nombre>Wandoujian</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005115984</codigo>
+      <nombre>Yunnan Lettuces</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116639</codigo>
+      <nombre>Machixian</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116776</codigo>
+      <nombre>Local Spinach</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116790</codigo>
+      <nombre>Yellow Xincai (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116806</codigo>
+      <nombre>Black Rapeseed</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005118572</codigo>
+      <nombre>Local Shanghaiqing</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005118817</codigo>
+      <nombre>Spinach</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005118831</codigo>
+      <nombre>Wawacai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005119975</codigo>
+      <nombre>Hongshujian</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005122654</codigo>
+      <nombre>Zhijiang Red Bolt</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005128748</codigo>
+      <nombre>Huanghuacai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000175</codigo>
+      <nombre>Kuaicai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000571</codigo>
+      <nombre>Suizhou Bubble Green</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011002414</codigo>
+      <nombre>Panax Notoginseng</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011006689</codigo>
+      <nombre>Dongmenkou Xiaobaicai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011006948</codigo>
+      <nombre>Foreign Garland Chrysanthemum </nombre>
+    </producto>
+    <producto>
+      <codigo>102900011006955</codigo>
+      <nombre>Ice Grass</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011007464</codigo>
+      <nombre>Perilla</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011007471</codigo>
+      <nombre>Mint</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011007495</codigo>
+      <nombre>The Dandelion</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008133</codigo>
+      <nombre>Siguajian</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008164</codigo>
+      <nombre>Naibaicai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008485</codigo>
+      <nombre>Mustard</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008492</codigo>
+      <nombre>Big Broccoli</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008515</codigo>
+      <nombre>Miantiaocai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008522</codigo>
+      <nombre>Sweet Chinese Cabbage</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008676</codigo>
+      <nombre>Jicai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011015384</codigo>
+      <nombre>Malan Head</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011015391</codigo>
+      <nombre>Ganlanye</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011021644</codigo>
+      <nombre>Hongshan Caitai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011022849</codigo>
+      <nombre>The Local Yellow Youcai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011022924</codigo>
+      <nombre>Green Caitai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011023464</codigo>
+      <nombre>Xiaoqingcai (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011026502</codigo>
+      <nombre>Fresh Rice Dumplings Leaves</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011026618</codigo>
+      <nombre>Aihao</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011027462</codigo>
+      <nombre>Naibai Caimiao</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011027615</codigo>
+      <nombre>Juhua Youcai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011029688</codigo>
+      <nombre>Shuanggou Cabbage</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030042</codigo>
+      <nombre>Zhijiang Red Bolt (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030059</codigo>
+      <nombre>Yunnan Lettuce (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030097</codigo>
+      <nombre>Yunnan Leaf Lettuce (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030103</codigo>
+      <nombre>Garden Chrysanthemum (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030110</codigo>
+      <nombre>Spinach (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030134</codigo>
+      <nombre>Caixin (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030141</codigo>
+      <nombre>Shanghai Green (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030158</codigo>
+      <nombre>Xiaoqingcai (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030400</codigo>
+      <nombre>Hongshan Shoutidai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030417</codigo>
+      <nombre>Hongshan Gift Box</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030905</codigo>
+      <nombre>Yuxingcao (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031216</codigo>
+      <nombre>Ice Grass (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032176</codigo>
+      <nombre>Basil (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032282</codigo>
+      <nombre>Xiangtianhongcaitai (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032480</codigo>
+      <nombre>Artemisia Stelleriana</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032589</codigo>
+      <nombre>Yuxingcao </nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032787</codigo>
+      <nombre>Zhuyecai (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033081</codigo>
+      <nombre>Chuncai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033173</codigo>
+      <nombre>Sophora Japonica</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033234</codigo>
+      <nombre>Hongshujian (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033241</codigo>
+      <nombre>Caidian Quinoa Artemisia (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033531</codigo>
+      <nombre>Red Coral (Leaf)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033562</codigo>
+      <nombre>Red Oak Leaf</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033586</codigo>
+      <nombre>Green Butter</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033906</codigo>
+      <nombre>Powcan Mountain Chinese Cabbage </nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033920</codigo>
+      <nombre>Huangxincai (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034200</codigo>
+      <nombre>Amaranth (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034217</codigo>
+      <nombre>Chinese Cabbage (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034224</codigo>
+      <nombre>Xiaoqingcai (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034231</codigo>
+      <nombre>Cabbage Stem (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034316</codigo>
+      <nombre>Zhimaxiancai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034323</codigo>
+      <nombre>Xianzongye</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034354</codigo>
+      <nombre>Xianzongye (Bag) (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035481</codigo>
+      <nombre>Foreign Garland Chrysanthemum  (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035764</codigo>
+      <nombre>Longyacai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035771</codigo>
+      <nombre>Yellow Baicai (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035849</codigo>
+      <nombre>Chinese Cabbage Seedling</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011036686</codigo>
+      <nombre>Muercai (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051000890</codigo>
+      <nombre>Broccoli</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051009220</codigo>
+      <nombre>Youcaitai</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051010455</codigo>
+      <nombre>Huangbaicai (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051010790</codigo>
+      <nombre>Purple Beicai</nombre>
+    </producto>
+    <producto>
+      <codigo>106971563780002</codigo>
+      <nombre>Xianzongye (Bag) (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106972776821582</codigo>
+      <nombre>Xianzongye (Bag) (3)</nombre>
+    </producto>
+  </categoria>
+  <categoria codigo="1011010201" nombre="Cabbage">
+    <producto>
+      <codigo>102900005116714</codigo>
+      <nombre>Broccoli</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000632</codigo>
+      <nombre>Purple Cabbage (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011009970</codigo>
+      <nombre>Qinggengsanhua</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033913</codigo>
+      <nombre>Purple Cabbage (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034026</codigo>
+      <nombre>Zhijiang Qinggengsanhua</nombre>
+    </producto>
+  </categoria>
+  <categoria codigo="1011010402" nombre="Aquatic Tuberous Vegetables">
+    <producto>
+      <codigo>102900005116042</codigo>
+      <nombre>Lotus Root</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116899</codigo>
+      <nombre>Net Lotus Root (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005118824</codigo>
+      <nombre>High Melon (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011001561</codigo>
+      <nombre>Lotus (Ea)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011001691</codigo>
+      <nombre>Water Chestnut (Lingjiao)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011007969</codigo>
+      <nombre>Red Lotus Root Zone</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011009277</codigo>
+      <nombre>Water Chestnut</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011010891</codigo>
+      <nombre>Wild Lotus Root (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011018132</codigo>
+      <nombre>Wild Pink Lotus Root</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011021842</codigo>
+      <nombre>Honghu Lotus Root Powder (Fenou)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011023976</codigo>
+      <nombre>Net Lotus Root (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011024010</codigo>
+      <nombre>Fresh Lotus Root Zone (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032114</codigo>
+      <nombre>Water Chestnut (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032732</codigo>
+      <nombre>High Melon (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034569</codigo>
+      <nombre>Honghu Lotus (Lotus Root)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035511</codigo>
+      <nombre>Net Lotus Root (3)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035962</codigo>
+      <nombre>Wild Lotus Root (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051000944</codigo>
+      <nombre>Honghu Lotus Root</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051006229</codigo>
+      <nombre>Lotus Root Tip</nombre>
+    </producto>
+  </categoria>
+  <categoria codigo="1011010501" nombre="Solanum">
+    <producto>
+      <codigo>102900005116257</codigo>
+      <nombre>Eggplant (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116509</codigo>
+      <nombre>Green Eggplant (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000335</codigo>
+      <nombre>Round Eggplant</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011009444</codigo>
+      <nombre>Dalong Eggplant</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011016909</codigo>
+      <nombre>Hua Eggplant</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011022764</codigo>
+      <nombre>Changxianqie</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033975</codigo>
+      <nombre>Green Eggplant (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033982</codigo>
+      <nombre>Eggplant (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033999</codigo>
+      <nombre>Round Eggplant (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051000463</codigo>
+      <nombre>Round Eggplant (2)</nombre>
+    </producto>
+  </categoria>
+  <categoria codigo="1011010504" nombre="Capsicum">
+    <producto>
+      <codigo>102900005116219</codigo>
+      <nombre>Red Hot Peppers</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116226</codigo>
+      <nombre>Green Hot Peppers</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116233</codigo>
+      <nombre>Red Pepper (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116905</codigo>
+      <nombre>Green Hangjiao (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116943</codigo>
+      <nombre>Red Hang Pepper</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005117056</codigo>
+      <nombre>Paopaojiao (Jingpin)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005117209</codigo>
+      <nombre>7 Colour Pepper (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005119968</codigo>
+      <nombre>Green Hangzhou Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005123880</codigo>
+      <nombre>Bell Pepper (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005125808</codigo>
+      <nombre>Millet Pepper</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000328</codigo>
+      <nombre>Luosi Pepper</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011000861</codigo>
+      <nombre>Red Line Pepper</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011001219</codigo>
+      <nombre>The Red Bell Pepper (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011009772</codigo>
+      <nombre>Fruit Pepper (Orange)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011016701</codigo>
+      <nombre>Wuhu Green Pepper (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011022030</codigo>
+      <nombre>Pepper Mix</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011023648</codigo>
+      <nombre>Wuhu Green Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011027479</codigo>
+      <nombre>Xiaozhoupi</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011028407</codigo>
+      <nombre>Yuganjiao</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011029176</codigo>
+      <nombre>Lameizi</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011029275</codigo>
+      <nombre>Purple Hot Peppers</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011029299</codigo>
+      <nombre>Purple Screw Pepper</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011029305</codigo>
+      <nombre>Fruit Chili</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031100</codigo>
+      <nombre>Millet Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031582</codigo>
+      <nombre>Green Hot Peppers (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031735</codigo>
+      <nombre>7 Colour Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031742</codigo>
+      <nombre>Bell Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031759</codigo>
+      <nombre>Red Bell Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032022</codigo>
+      <nombre>Xiaozhoupi (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032145</codigo>
+      <nombre>Wuhu Green Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032206</codigo>
+      <nombre>Green Hang Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032213</codigo>
+      <nombre>Red Hang Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032220</codigo>
+      <nombre>Fruit Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032237</codigo>
+      <nombre>Green Line Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032244</codigo>
+      <nombre>Red Hot Peppers (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032251</codigo>
+      <nombre>Luosi Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032343</codigo>
+      <nombre>7 Colour Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032350</codigo>
+      <nombre>Bell Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032367</codigo>
+      <nombre>Red Bell Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032848</codigo>
+      <nombre>Ginger And Xiaomijiao Mix (Small Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034262</codigo>
+      <nombre>Red Pepper (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034439</codigo>
+      <nombre>Green And Red Hang Pepper Mix (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035078</codigo>
+      <nombre>Red Pepper (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011036242</codigo>
+      <nombre>Green And Red Jian Pepper Mix (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051004294</codigo>
+      <nombre>Green Line Pepper</nombre>
+    </producto>
+  </categoria>
+  <categoria codigo="1011010801" nombre="Edible Mushroom">
+    <producto>
+      <codigo>102900005115250</codigo>
+      <nombre>Xixia Black Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116530</codigo>
+      <nombre>Xixia Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116547</codigo>
+      <nombre>Needle Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116837</codigo>
+      <nombre>Ping Mushroom</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005116912</codigo>
+      <nombre>Jigu Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005117353</codigo>
+      <nombre>The White Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005119098</codigo>
+      <nombre>The Agaricus Bisporus</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005119104</codigo>
+      <nombre>The Crab Flavor Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005119944</codigo>
+      <nombre>Haixian Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900005125815</codigo>
+      <nombre>Apricot Bao Mushroom (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011001806</codigo>
+      <nombre>Jigu Mushroom (Bunch)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011001813</codigo>
+      <nombre>Needle Mushroom (Bag) (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011007044</codigo>
+      <nombre>Tremella (Flower)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011008577</codigo>
+      <nombre>Hericium </nombre>
+    </producto>
+    <producto>
+      <codigo>102900011009246</codigo>
+      <nombre>Fresh Black Fungus (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011010563</codigo>
+      <nombre>Chicken Fir Bacteria</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011011058</codigo>
+      <nombre>Black Porcini</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011011546</codigo>
+      <nombre>Haixian Mushroom (Bag) (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011011669</codigo>
+      <nombre>Xiuzhen Mushroom</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011011782</codigo>
+      <nombre>Chinese Caterpillar Fungus Flowers (Box) (1)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011012482</codigo>
+      <nombre>Tea Tree Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011012871</codigo>
+      <nombre>Black Chicken  Mushroom</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011012994</codigo>
+      <nombre>Apricot Bao Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011013274</codigo>
+      <nombre>The White Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011018095</codigo>
+      <nombre>Chinese Caterpillar Fungus Flowers (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011021675</codigo>
+      <nombre>Chopped Red Pine</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011021699</codigo>
+      <nombre>The Steak Mushrooms</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011023075</codigo>
+      <nombre>White Jelly Mushroom</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011026793</codigo>
+      <nombre>Apricot Bao Mushroom (250 G)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030561</codigo>
+      <nombre>Chopped Red Pine (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030608</codigo>
+      <nombre>The Steak Mushrooms (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030615</codigo>
+      <nombre>The Pork Stomach Mushroom (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030622</codigo>
+      <nombre>Black Porcini (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030639</codigo>
+      <nombre>Black Chicken Fir Bacteria (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030912</codigo>
+      <nombre>Haixian Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011030929</codigo>
+      <nombre>Fresh Edible Fungus (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031599</codigo>
+      <nombre>Apricot Bao Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031841</codigo>
+      <nombre>Agaricus Bisporus (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031858</codigo>
+      <nombre>Needle Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031926</codigo>
+      <nombre>Chinese Caterpillar Fungus Flowers (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011031995</codigo>
+      <nombre>Jigu (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032619</codigo>
+      <nombre>Xixia Xianggu Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032626</codigo>
+      <nombre>Fresh Edible Fungus (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032633</codigo>
+      <nombre>Fresh Sea (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011032640</codigo>
+      <nombre>Jigu (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033937</codigo>
+      <nombre>Needle Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033944</codigo>
+      <nombre>Apricot Bao Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011033968</codigo>
+      <nombre>Xixia Black Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034330</codigo>
+      <nombre>Agaricus Bisporus (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034538</codigo>
+      <nombre>Black Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011034705</codigo>
+      <nombre>The Fungus Mushroom Hot Pot Package (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035740</codigo>
+      <nombre>Crab Flavor Mushroom And White Mushroom Mix (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011035788</codigo>
+      <nombre>Xixia Xianggu Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011036068</codigo>
+      <nombre>Mushroom And Leaf Mix (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900011036266</codigo>
+      <nombre>Velvet Antler Mushroom (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>102900051009336</codigo>
+      <nombre>Chinese Caterpillar Fungus Flowers</nombre>
+    </producto>
+    <producto>
+      <codigo>106930274220092</codigo>
+      <nombre>The Crab Flavor Mushroom (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>106930274620090</codigo>
+      <nombre>Haixian Mushroom (Bag) (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106931885000035</codigo>
+      <nombre>Embroidered Aureus</nombre>
+    </producto>
+    <producto>
+      <codigo>106931885000356</codigo>
+      <nombre>Embroidered Aureus (Bag)</nombre>
+    </producto>
+    <producto>
+      <codigo>106949711300068</codigo>
+      <nombre>Needle Mushroom (Bag) (3)</nombre>
+    </producto>
+    <producto>
+      <codigo>106949711300167</codigo>
+      <nombre>Needle Mushroom (Bag) (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106949711300259</codigo>
+      <nombre>Needle Mushroom (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>106956146480197</codigo>
+      <nombre>The White Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106956146480203</codigo>
+      <nombre>The Crab Flavor Mushroom (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106957634300010</codigo>
+      <nombre>The White Mushroom (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>106957634300058</codigo>
+      <nombre>The Crab Flavor Mushroom (Box)</nombre>
+    </producto>
+    <producto>
+      <codigo>106958851400125</codigo>
+      <nombre>Haixian Mushroom (Bag) (4)</nombre>
+    </producto>
+    <producto>
+      <codigo>106971533450003</codigo>
+      <nombre>Haixian Mushroom (Bunch)</nombre>
+    </producto>
+    <producto>
+      <codigo>106971533455008</codigo>
+      <nombre>Haixian Mushroom (Bag) (3)</nombre>
+    </producto>
+    <producto>
+      <codigo>106973223300667</codigo>
+      <nombre>Chinese Caterpillar Fungus Flowers (Box) (2)</nombre>
+    </producto>
+    <producto>
+      <codigo>106973990980123</codigo>
+      <nombre>Hfyg Haixian Mushroom (Bunch)</nombre>
+    </producto>
+  </categoria>
+</catalogo>

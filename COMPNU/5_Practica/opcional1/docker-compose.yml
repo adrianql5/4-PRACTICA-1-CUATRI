@@ -1,0 +1,26 @@
+services:
+  redis-servidor:
+    build: ./redis 
+    command: ["redis-server", "--protected-mode", "no", "--requirepass", "${REDIS_PASSWORD}"]
+    networks:
+    - backend
+
+  webapp:
+    build: ./webapp 
+    command: ["flask", "run"]
+    ports:
+      - "80:5000"
+    volumes:
+      - ./webapp/src:/src 
+    depends_on:
+      - redis-servidor
+    networks:
+      - frontend
+      - backend
+    environment:
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+
+networks: 
+  frontend:
+  backend:
+    internal: true 

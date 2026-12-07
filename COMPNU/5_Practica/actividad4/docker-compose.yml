@@ -1,0 +1,18 @@
+services:
+  redis-servidor:
+    build: ./redis 
+    command: ["redis-server", "--protected-mode", "no"]
+
+  webapp:
+    build: ./webapp 
+    command: ["flask", "run"]
+    ports:
+      - "80:5000"
+    volumes:
+      - ./webapp/src:/src 
+    depends_on:
+      - redis-servidor
+
+networks: 
+  default:
+    name: red-adrian

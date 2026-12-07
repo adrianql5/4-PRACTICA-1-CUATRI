@@ -1,0 +1,105 @@
+# ============================================================
+#  SECRETOS Y DATOS PRIVADOS (no subir nunca)
+# ============================================================
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+.env
+.env.*
+*.env
+!.env.example
+credentials
+credentials.*
+
+# Terraform / OpenTofu: el estado guarda IDs de cuenta, ARNs, IPs y a veces secretos
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+*.tfplan
+tfplan
+
+# Claves de AWS Academy
+COMPNU/AWS/
+
+# Notas para Claude / configuración local
+CLAUDE.md
+.claude/
+
+# ENSER no se sube: el proyecto vive en su propio repo
+# https://github.com/adrianql5/TapeaCompostela (enlazado en el README)
+ENSER/
+
+# ============================================================
+#  COSAS PESADAS E INÚTILES
+# ============================================================
+# Comprimidos (entregas duplicadas, VMs, distribuciones de Hadoop...)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.iso
+*.ova
+*.vmdk
+*.qcow2
+*.utm
+
+# Datos de HDFS generados por los contenedores
+hdfs-data/
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Java / Gradle / Maven
+.gradle/
+build/
+bin/
+target/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Node
+node_modules/
+dist/
+.npm/
+
+# LaTeX / Typst auxiliares
+*.aux
+*.log
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+*.out
+
+# Obsidian (estado local de la ventana)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# IDEs y sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*~
+*.swp

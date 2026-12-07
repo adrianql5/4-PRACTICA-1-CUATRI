@@ -1,0 +1,141 @@
+<Schema name="Supermercado" description="Cubo para la base de datos de un supermercado chino de productos frescos">
+    <Cube name="Ventas" caption="Ventas" visible="true" cache="true" enabled="true">
+        <Table name="fact_ventas" schema="public">
+        </Table>
+        <Dimension type="StandardDimension" visible="true" foreignKey="id_fecha" highCardinality="false" name="Fecha" caption="Fecha">
+            <Hierarchy name="Calendario" visible="true" hasAll="true" allMemberName="Todas las fechas" primaryKey="id_fecha" caption="Calendario">
+                <Table name="dim_fecha" schema="public">
+                </Table>
+                <Level name="Anio" visible="true" column="anio" type="Integer" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="A&#241;o">
+                </Level>
+                <Level name="Trimestre" visible="true" column="trimestre" type="Integer" uniqueMembers="false" levelType="Regular" hideMemberIf="Never" caption="Trimestre">
+                </Level>
+                <Level name="Mes" visible="true" column="mes" nameColumn="nombre_mes" ordinalColumn="mes" type="Integer" uniqueMembers="false" levelType="Regular" hideMemberIf="Never" caption="Mes">
+                </Level>
+                <Level name="Dia" visible="true" column="dia" type="Integer" uniqueMembers="false" levelType="Regular" hideMemberIf="Never" caption="D&#237;a">
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="DiaSemana" visible="true" hasAll="true" allMemberName="Todos los d&#237;as" primaryKey="id_fecha" caption="D&#237;a de la semana">
+                <Table name="dim_fecha" schema="public">
+                </Table>
+                <Level name="DiaSemana" visible="true" column="dia_semana" nameColumn="nombre_dia" ordinalColumn="dia_semana" type="Integer" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="D&#237;a de la semana">
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="Estacion" visible="true" hasAll="true" allMemberName="Todas las estaciones" primaryKey="id_fecha" caption="Estaci&#243;n">
+                <Table name="dim_fecha" schema="public">
+                </Table>
+                <Level name="Estacion" visible="true" column="estacion" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Estaci&#243;n">
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="TipoDia" visible="true" hasAll="true" allMemberName="Todos los tipos de d&#237;a" primaryKey="id_fecha" caption="Tipo de d&#237;a">
+                <Table name="dim_fecha" schema="public">
+                </Table>
+                <Level name="TipoDia" visible="true" column="tipo_dia" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Tipo de d&#237;a">
+                </Level>
+                <Level name="Festivo" visible="true" column="nombre_festivo" type="String" uniqueMembers="false" levelType="Regular" hideMemberIf="IfBlankName" caption="Festivo">
+                </Level>
+            </Hierarchy>
+        </Dimension>
+        <Dimension type="StandardDimension" visible="true" foreignKey="id_franja_horaria" highCardinality="false" name="FranjaHoraria" caption="Franja horaria">
+            <Hierarchy name="FranjaHora" visible="true" hasAll="true" allMemberName="Todas las horas" primaryKey="id_franja_horaria" caption="Franja y hora">
+                <Table name="dim_franja_horaria" schema="public">
+                </Table>
+                <Level name="Franja" visible="true" column="franja" ordinalColumn="orden_franja" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Franja horaria">
+                </Level>
+                <Level name="Hora" visible="true" column="hora" type="Integer" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Hora">
+                </Level>
+            </Hierarchy>
+        </Dimension>
+        <Dimension type="StandardDimension" visible="true" foreignKey="id_producto" highCardinality="false" name="Producto" caption="Producto">
+            <Hierarchy name="CategoriaProducto" visible="true" hasAll="true" allMemberName="Todos los productos" primaryKey="id_producto" caption="Categor&#237;a y producto">
+                <Table name="dim_producto" schema="public">
+                </Table>
+                <Level name="Categoria" visible="true" column="categoria" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Categor&#237;a">
+                </Level>
+                <Level name="Producto" visible="true" column="codigo" nameColumn="nombre" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Producto">
+                    <Property name="Codigo" column="codigo" type="String" caption="C&#243;digo">
+                    </Property>
+                    <Property name="UnidadVenta" column="unidad_venta" type="String" caption="Unidad de venta">
+                    </Property>
+                    <Property name="TasaMerma" column="tasa_merma" type="Numeric" caption="Tasa de merma">
+                    </Property>
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="UnidadVenta" visible="true" hasAll="true" allMemberName="Todas las unidades" primaryKey="id_producto" caption="Unidad de venta">
+                <Table name="dim_producto" schema="public">
+                </Table>
+                <Level name="UnidadVenta" visible="true" column="unidad_venta" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Unidad de venta">
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="TramoMerma" visible="true" hasAll="true" allMemberName="Todos los tramos" primaryKey="id_producto" caption="Tramo de merma">
+                <Table name="dim_producto" schema="public">
+                </Table>
+                <Level name="TramoMerma" visible="true" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Tramo de merma">
+                    <KeyExpression>
+                        <SQL dialect="generic">
+                            <![CDATA[CASE WHEN tasa_merma = 0 THEN '0 %' WHEN tasa_merma < 5 THEN 'menos del 5 %'
+ WHEN tasa_merma < 10 THEN '5-10 %' WHEN tasa_merma < 15 THEN '10-15 %' ELSE '15 % o mas' END]]>
+                        </SQL>
+                    </KeyExpression>
+                    <OrdinalExpression>
+                        <SQL dialect="generic">
+                            <![CDATA[CASE WHEN tasa_merma = 0 THEN 1 WHEN tasa_merma < 5 THEN 2 WHEN tasa_merma < 10 THEN 3 WHEN tasa_merma < 15 THEN 4 ELSE 5 END]]>
+                        </SQL>
+                    </OrdinalExpression>
+                </Level>
+            </Hierarchy>
+        </Dimension>
+        <Dimension type="StandardDimension" visible="true" foreignKey="id_tipo_operacion" highCardinality="false" name="TipoOperacion" caption="Tipo de operaci&#243;n">
+            <Hierarchy name="Operacion" visible="true" hasAll="true" allMemberName="Todas las operaciones" primaryKey="id_tipo_operacion" caption="Operaci&#243;n">
+                <Table name="dim_tipo_operacion" schema="public">
+                </Table>
+                <Level name="Operacion" visible="true" column="tipo" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Operaci&#243;n">
+                </Level>
+            </Hierarchy>
+            <Hierarchy name="Descuento" visible="true" hasAll="true" allMemberName="Con y sin descuento" primaryKey="id_tipo_operacion" caption="Descuento">
+                <Table name="dim_tipo_operacion" schema="public">
+                </Table>
+                <Level name="Descuento" visible="true" column="descuento" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never" caption="Descuento">
+                </Level>
+            </Hierarchy>
+        </Dimension>
+        <Measure name="NumLineas" column="num_lineas" formatString="#,##0" aggregator="sum" caption="N&#250;mero de l&#237;neas" visible="true">
+        </Measure>
+        <Measure name="KgVendidos" column="kg_vendidos" formatString="#,##0.000" aggregator="sum" caption="Kg vendidos" visible="true">
+        </Measure>
+        <Measure name="UnidadesVendidas" column="unidades_vendidas" formatString="#,##0" aggregator="sum" caption="Unidades vendidas" visible="true">
+        </Measure>
+        <Measure name="Importe" column="importe" formatString="#,##0.00" aggregator="sum" caption="Importe (RMB)" visible="true">
+        </Measure>
+        <Measure name="CosteMayorista" column="coste_mayorista" formatString="#,##0.00" aggregator="sum" caption="Coste mayorista (RMB)" visible="true">
+        </Measure>
+        <Measure name="Margen" column="margen" formatString="#,##0.00" aggregator="sum" caption="Margen (RMB)" visible="true">
+        </Measure>
+        <Measure name="DiasConVentas" column="id_fecha" formatString="#,##0" aggregator="distinct-count" caption="D&#237;as con ventas" visible="true">
+        </Measure>
+        <Measure name="ImporteKg" formatString="#,##0.00" aggregator="sum" caption="Importe de productos por kg" visible="false">
+            <MeasureExpression>
+                <SQL dialect="generic">
+                    <![CDATA[CASE WHEN kg_vendidos <> 0 THEN importe ELSE 0 END]]>
+                </SQL>
+            </MeasureExpression>
+        </Measure>
+        <Measure name="ImporteUnidad" formatString="#,##0.00" aggregator="sum" caption="Importe de productos por unidad" visible="false">
+            <MeasureExpression>
+                <SQL dialect="generic">
+                    <![CDATA[CASE WHEN unidades_vendidas <> 0 THEN importe ELSE 0 END]]>
+                </SQL>
+            </MeasureExpression>
+        </Measure>
+        <CalculatedMember name="PctMargen" formatString="0.00%" caption="% de margen" formula="IIf([Measures].[Importe] = 0, NULL, [Measures].[Margen] / [Measures].[Importe])" dimension="Measures" visible="true">
+        </CalculatedMember>
+        <CalculatedMember name="PrecioMedioKg" formatString="#,##0.00" caption="Precio medio (RMB/kg)" formula="IIf([Measures].[KgVendidos] = 0, NULL, [Measures].[ImporteKg] / [Measures].[KgVendidos])" dimension="Measures" visible="true">
+        </CalculatedMember>
+        <CalculatedMember name="PrecioMedioUnidad" formatString="#,##0.00" caption="Precio medio (RMB/unidad)" formula="IIf([Measures].[UnidadesVendidas] = 0, NULL, [Measures].[ImporteUnidad] / [Measures].[UnidadesVendidas])" dimension="Measures" visible="true">
+        </CalculatedMember>
+        <CalculatedMember name="TasaDevolucion" formatString="0.000%" caption="Tasa de devoluci&#243;n" formula="IIf(([Measures].[Importe], [TipoOperacion.Operacion].[sale]) = 0, NULL, -([Measures].[Importe], [TipoOperacion.Operacion].[return]) / ([Measures].[Importe], [TipoOperacion.Operacion].[sale]))" dimension="Measures" visible="true">
+        </CalculatedMember>
+        <CalculatedMember name="ImporteMedioDiario" formatString="#,##0.00" caption="Importe medio diario (RMB)" formula="IIf([Measures].[DiasConVentas] = 0, NULL, [Measures].[Importe] / [Measures].[DiasConVentas])" dimension="Measures" visible="true">
+        </CalculatedMember>
+    </Cube>
+</Schema>

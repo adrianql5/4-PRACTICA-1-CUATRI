@@ -1,0 +1,23 @@
+services:
+  nfs-server:
+    image: erichough/nfs-server
+    container_name: nfs-server
+    cap_add:
+      - SYS_ADMIN
+      - SYS_MODULE
+    environment:
+      - NFS_EXPORT_0=/data *(rw,no_subtree_check)
+    volumes:
+      - nfs-data:/data
+      - /lib/modules:/lib/modules:ro
+    restart: unless-stopped
+    networks:
+      - k8s
+
+volumes:
+  nfs-data:
+
+networks:
+      k8s:
+        name: minikube
+        external: true

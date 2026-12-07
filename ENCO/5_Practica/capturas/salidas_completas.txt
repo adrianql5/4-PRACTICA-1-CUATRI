@@ -1,0 +1,219 @@
+
+root@amanda-quiroga:~# systemctl restart xinetd
+root@amanda-quiroga:~# ss -tlnp | grep 10080
+LISTEN 0      64           0.0.0.0:10080      0.0.0.0:*    users:(("xinetd",pid=32162,fd=5))                       
+root@amanda-quiroga:~# pgrep -a amandad
+
+=====P3
+root@amanda-quiroga:~# systemctl restart xinetd
+root@amanda-quiroga:~# ss -tlnp | grep 10080
+root@amanda-quiroga:~# pgrep -a amandad
+=====P4
+backup@amanda-quiroga:~$ ls -l /space/vtapes/DailySet1/slots /space/vtapes/DailySet1/slots/slot1
+/space/vtapes/DailySet1/slots:
+total 28
+lrwxrwxrwx 1 backup backup    5 Jan  6 12:34 data -> slot1
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot1
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot2
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot3
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot4
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot5
+drwxrwxr-x 2 backup backup 4096 Jan  6 12:34 slot6
+-rw------- 1 backup backup 1080 Jan  6 12:34 state
+
+/space/vtapes/DailySet1/slots/slot1:
+total 32
+-rw------- 1 backup backup 32768 Jan  6 12:34 00000.DailySet1-01
+=====OK
+backup@amanda-quiroga:~$ amcheck DailySet1
+Amanda Tape Server Host Check
+-----------------------------
+NOTE: Holding disk '/dumps/amanda': 11689984 KB disk space available, using 11177984 KB
+slot 1: volume 'DailySet1-01'
+Will write to volume 'DailySet1-01' in slot 1.
+NOTE: skipping tape-writable test
+NOTE: storage 'DailySet1': retentions-tapes (5) <= runspercycle (5)
+NOTE: host info dir '/var/lib/amanda/DailySet1/curinfo/amanda-quiroga' does not exist
+      It will be created on the next run
+NOTE: index dir '/var/lib/amanda/DailySet1/index/amanda-quiroga' does not exist
+      it will be created on the next run
+Server check took 0.050 seconds
+Amanda Backup Client Hosts Check
+--------------------------------
+Client check: 1 host checked in 2.075 seconds.  0 problems found.
+(brought to you by Amanda 3.5.4)
+=====NOX
+root@amanda-quiroga:~# systemctl stop xinetd
+backup@amanda-quiroga:~$ amcheck DailySet1
+Amanda Tape Server Host Check
+-----------------------------
+NOTE: Holding disk '/dumps/amanda': 11689984 KB disk space available, using 11177984 KB
+slot 1: volume 'DailySet1-01'
+Will write to volume 'DailySet1-01' in slot 1.
+NOTE: skipping tape-writable test
+NOTE: storage 'DailySet1': retentions-tapes (5) <= runspercycle (5)
+NOTE: host info dir '/var/lib/amanda/DailySet1/curinfo/amanda-quiroga' does not exist
+      It will be created on the next run
+NOTE: index dir '/var/lib/amanda/DailySet1/index/amanda-quiroga' does not exist
+      it will be created on the next run
+Server check took 0.051 seconds
+Amanda Backup Client Hosts Check
+--------------------------------
+ERROR: amanda-quiroga: selfcheck request failed: Connection refused
+Client check: 1 host checked in 13.039 seconds.  1 problem found.
+(brought to you by Amanda 3.5.4)
+=====START
+root@amanda-quiroga:~# systemctl start xinetd
+backup@amanda-quiroga:~$ amcheck DailySet1
+Amanda Tape Server Host Check
+-----------------------------
+NOTE: Holding disk '/dumps/amanda': 11689984 KB disk space available, using 11177984 KB
+slot 1: volume 'DailySet1-01'
+Will write to volume 'DailySet1-01' in slot 1.
+NOTE: skipping tape-writable test
+NOTE: storage 'DailySet1': retentions-tapes (5) <= runspercycle (5)
+NOTE: host info dir '/var/lib/amanda/DailySet1/curinfo/amanda-quiroga' does not exist
+      It will be created on the next run
+NOTE: index dir '/var/lib/amanda/DailySet1/index/amanda-quiroga' does not exist
+      it will be created on the next run
+Server check took 0.050 seconds
+Amanda Backup Client Hosts Check
+--------------------------------
+Client check: 1 host checked in 8.087 seconds.  0 problems found.
+(brought to you by Amanda 3.5.4)
+
+backup@amanda-quiroga:~$ crontab -l
+0 1 * * 1-5 /usr/sbin/amdump DailySet1
+active
+root@amanda-quiroga:~# timedatectl set-time "2030-01-06 12:00:00"  (ya hecho antes)
+root@amanda-quiroga:~# date
+dom 06 ene 2030 12:35:45 CET
+System clock synchronized: no
+              NTP service: inactive
+
+sáb 12 ene 2030 01:01:00 CET
+
+date                host           disk   lv storage   pool      tape or file file part status
+2030-01-07 01:00:01 amanda-quiroga /datos  0 DailySet1 DailySet1 DailySet1-01    1  1/1 OK 
+2030-01-08 01:00:16 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-02    1  1/1 OK 
+2030-01-09 01:00:25 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-03    1  1/1 OK 
+2030-01-10 01:00:15 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-04    1  1/1 OK 
+2030-01-11 01:00:30 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-05    1  1/1 OK 
+
+backup@amanda-quiroga:~$ amadmin DailySet1 find
+
+date                host           disk   lv storage   pool      tape or file file part status
+2030-01-07 01:00:01 amanda-quiroga /datos  0 DailySet1 DailySet1 DailySet1-01    1  1/1 OK 
+2030-01-08 01:00:16 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-02    1  1/1 OK 
+2030-01-09 01:00:25 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-03    1  1/1 OK 
+2030-01-10 01:00:15 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-04    1  1/1 OK 
+2030-01-11 01:00:30 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-05    1  1/1 OK 
+2030-01-14 01:00:01 amanda-quiroga /datos  0 DailySet1 DailySet1 DailySet1-06    1  1/1 OK 
+backup@amanda-quiroga:~$ du -sh /space/vtapes/DailySet1/slots/slot*
+72K	/space/vtapes/DailySet1/slots/slot1
+201M	/space/vtapes/DailySet1/slots/slot2
+201M	/space/vtapes/DailySet1/slots/slot3
+72K	/space/vtapes/DailySet1/slots/slot4
+72K	/space/vtapes/DailySet1/slots/slot5
+201M	/space/vtapes/DailySet1/slots/slot6
+
+backup@amanda-quiroga:~$ amadmin DailySet1 find
+
+date                host           disk   lv storage   pool      tape or file file part status
+2030-01-10 01:00:15 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-04    1  1/1 OK 
+2030-01-11 01:00:30 amanda-quiroga /datos  2 DailySet1 DailySet1 DailySet1-05    1  1/1 OK 
+2030-01-14 01:00:01 amanda-quiroga /datos  0 DailySet1 DailySet1 DailySet1-06    1  1/1 OK 
+2030-01-15 01:00:28 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-01    1  1/1 OK 
+2030-01-16 01:00:15 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-02    1  1/1 OK 
+2030-01-17 01:00:31 amanda-quiroga /datos  1 DailySet1 DailySet1 DailySet1-03    1  1/1 OK 
+Versión 1: creada el lunes
+Versión 2: añadida el martes
+Versión 3: añadida el miércoles
+root@amanda-quiroga:~# mkdir -p /recuperado/v1 /recuperado/v2 /recuperado/v3
+root@amanda-quiroga:~# amrecover
+AMRECOVER Version 3.5.4. Contacting server on amanda-quiroga ...
+220 amanda-quiroga AMANDA index server (3.5.4) ready.
+Setting restore date to today (2030-01-17)
+200 Working date set to 2030-01-17.
+200 Config set to DailySet1.
+200 Dump host set to amanda-quiroga.
+Use the setdisk command to choose dump disk to recover
+amrecover> listdisk
+200- List of disk for host amanda-quiroga
+201- /datos
+200 List of disk for host amanda-quiroga
+amrecover> setdisk /datos
+200 Disk set to /datos.
+amrecover> setdate 2030-01-14
+200 Working date set to 2030-01-14.
+amrecover> ls
+2030-01-14-01-00-01 leeme.txt
+2030-01-14-01-00-01 grande2.bin
+2030-01-14-01-00-01 grande1.bin
+2030-01-14-01-00-01 .
+amrecover> setdate 2030-01-15
+200 Working date set to 2030-01-15.
+amrecover> lcd /recuperado/v1
+amrecover> add notas.txt
+Added file /notas.txt
+amrecover> extract
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+The following tapes are needed: DailySet1-01
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+Load tape DailySet1-01 now
+Continue [?/Y/n/s/d]? Y
+0 kb 
+0 kb 
+./notas.txt
+
+amrecover> setdate 2030-01-16
+200 Working date set to 2030-01-16.
+amrecover> lcd /recuperado/v2
+amrecover> add notas.txt
+Added file /notas.txt
+amrecover> extract
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+The following tapes are needed: DailySet1-02
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+Load tape DailySet1-02 now
+Continue [?/Y/n/s/d]? Y
+0 kb 
+0 kb 
+./notas.txt
+
+amrecover> setdate 2030-01-17
+200 Working date set to 2030-01-17.
+amrecover> lcd /recuperado/v3
+amrecover> add notas.txt
+Added file /notas.txt
+amrecover> extract
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+The following tapes are needed: DailySet1-03
+
+Extracting files using tape drive chg-disk:/space/vtapes/DailySet1/slots on host amanda-quiroga.
+Load tape DailySet1-03 now
+Continue [?/Y/n/s/d]? Y
+0 kb 
+0 kb 
+./notas.txt
+
+amrecover> quit
+200 Good bye.
+root@amanda-quiroga:~# head /recuperado/v*/notas.txt
+==> /recuperado/v1/notas.txt <==
+Versión 1: creada el lunes
+
+==> /recuperado/v2/notas.txt <==
+Versión 1: creada el lunes
+Versión 2: añadida el martes
+
+==> /recuperado/v3/notas.txt <==
+Versión 1: creada el lunes
+Versión 2: añadida el martes
+Versión 3: añadida el miércoles
+root@amanda-quiroga:~# 

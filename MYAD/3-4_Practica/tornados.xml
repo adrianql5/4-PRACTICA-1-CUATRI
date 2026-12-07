@@ -1,0 +1,40 @@
+<Schema name="Tornados">
+  <Cube name="Fenomenos" visible="true" cache="true" enabled="true">
+    <Table name="fenomenos" schema="public">
+    </Table>
+    <Dimension type="TimeDimension" visible="true" foreignKey="tiempo" highCardinality="false" name="Tiempo">
+      <Hierarchy visible="true" hasAll="true" allMemberName="Todos los a&#241;os" primaryKey="id">
+        <Table name="tiempo" schema="public">
+        </Table>
+        <Level name="A&#241;o" visible="true" column="ano" type="Integer" uniqueMembers="true" levelType="TimeYears" hideMemberIf="Never">
+        </Level>
+        <Level name="Mes" visible="true" column="mes" nameColumn="texto_mes" type="Integer" uniqueMembers="false" levelType="TimeMonths" hideMemberIf="Never">
+        </Level>
+        <Level name="D&#237;a" visible="true" column="dia" type="Integer" uniqueMembers="false" levelType="TimeDays" hideMemberIf="Never">
+        </Level>
+      </Hierarchy>
+    </Dimension>
+    <Dimension type="StandardDimension" visible="true" foreignKey="localizacion" highCardinality="false" name="Localizaci&#243;n">
+      <Hierarchy visible="true" hasAll="true" primaryKey="id">
+        <Table name="localizacion" schema="public">
+        </Table>
+        <Level name="Estados" visible="true" column="codigo_estado" type="String" uniqueMembers="true" levelType="Regular" hideMemberIf="Never">
+        </Level>
+      </Hierarchy>
+    </Dimension>
+    <Dimension type="StandardDimension" visible="true" foreignKey="caracteristicas" highCardinality="false" name="Caracteristicas">
+      <Hierarchy visible="true" hasAll="true" primaryKey="id">
+        <Table name="caracteristicas" schema="public">
+        </Table>
+        <Level name="Magnitud" visible="true" column="magnitud" nameColumn="texto_magnitud" type="Integer" uniqueMembers="true" levelType="Regular" hideMemberIf="Never">
+        </Level>
+      </Hierarchy>
+    </Dimension>
+    <Measure name="Tornados" column="tornados" formatString="#,###" aggregator="sum" visible="true">
+    </Measure>
+    <Measure name="Heridos" column="heridos" formatString="#,###" aggregator="sum" visible="true">
+    </Measure>
+    <Measure name="Muertos" column="muertos" formatString="#,###" aggregator="sum" visible="true">
+    </Measure>
+  </Cube>
+</Schema>
